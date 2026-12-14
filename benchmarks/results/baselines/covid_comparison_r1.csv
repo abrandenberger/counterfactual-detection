@@ -1,0 +1,29 @@
+series,method,setting,date,peak_ratio,significance,p_val,detected
+Meade County,derivative,k=2,2020-08-27,6.473638254272338,17.771837375589353,2.044533675053181e-68,True
+Meade County,derivative,k=3,2020-08-28,6.16858887821027,17.706912011778932,7.465462518141434e-68,True
+Meade County,derivative,k=4,2020-08-28,5.907182802396375,14.586811328778806,1.7315050228723035e-48,True
+Meade County,derivative,k=5,2020-08-29,5.93768165696455,25.944254921354123,1.07920293695846e-146,True
+Meade County,derivative,k=6,2020-08-29,5.749075008006663,11.878021787616158,1.4938949320712157e-30,True
+Meade County,cusum_practical,window=7d,2020-08-16,,,,True
+Meade County,windowed_glr,window=7d,2020-09-03,,,,True
+Meade County,cusum_practical,window=14d,2020-08-16,,,,True
+Meade County,windowed_glr,window=14d,2020-08-18,,,,True
+Meade County,cusum_practical,window=21d,2020-08-16,,,,True
+Meade County,windowed_glr,window=21d,2020-08-16,,,,True
+Meade County,bocpd,default,2020-08-16,,,,True
+Meade County,l2_segmentation,default,2020-08-18,,,,True
+Meade County,kernel_cpd,default,2020-08-16,,,,True
+South Dakota statewide,derivative,k=2,2020-08-27,2.883527927334232,7.364615750319989,2.570596277334238e-11,True
+South Dakota statewide,derivative,k=3,2020-08-28,2.7941235920178986,8.841095105496283,6.415243613231842e-18,True
+South Dakota statewide,derivative,k=4,2020-08-28,2.6746874830194605,9.296053353541287,1.3288258292749748e-21,True
+South Dakota statewide,derivative,k=5,2020-08-29,2.691305044911806,8.007430376459649,1.2643404132101331e-14,True
+South Dakota statewide,derivative,k=6,2020-08-30,2.6130675246739954,7.133530536673626,1.8925622104371103e-13,True
+South Dakota statewide,cusum_practical,window=7d,2020-08-14,,,,True
+South Dakota statewide,windowed_glr,window=7d,2020-08-27,,,,True
+South Dakota statewide,cusum_practical,window=14d,2020-07-25,,,,True
+South Dakota statewide,windowed_glr,window=14d,2020-08-21,,,,True
+South Dakota statewide,cusum_practical,window=21d,2020-07-25,,,,True
+South Dakota statewide,windowed_glr,window=21d,2020-08-21,,,,True
+South Dakota statewide,bocpd,default,2020-08-31,,,,True
+South Dakota statewide,l2_segmentation,default,2020-08-27,,,,True
+South Dakota statewide,kernel_cpd,default,2020-08-27,,,,True
